@@ -17,4 +17,20 @@ Public, static copy of the de novo Oxford Nanopore assembly report for *Psilocyb
 - The report is self-contained: all charts, tables and interactive controls are embedded in `index.html`.
 - The section navigation links, which pointed back to the internal report URL, now point to the sections on this page.
 - The four Krona plots listed under **Files** were hosted on the internal analysis server and are not included here; they are listed by filename and marked as unavailable.
-- Server file paths shown in the report (for example under `/Kraken/...`) are provenance text, not links.
+- In the **Files** table, each row links to its download on GitHub Release v1.0; the original server path is kept underneath as provenance text.
+
+## Data files
+
+All six assembly and classification files are attached to [GitHub Release v1.0](https://github.com/anandamide420/Psilocybe-ochraceocentrata-genome/releases/tag/v1.0). The three FASTA files are gzip-compressed.
+
+| File | Download | Size |
+|---|---|---|
+| Selected assembly, contigs | [`P_ochraceocentrata.hifiasm.cov100.primary.medaka.fasta.gz`](https://github.com/anandamide420/Psilocybe-ochraceocentrata-genome/releases/download/v1.0/P_ochraceocentrata.hifiasm.cov100.primary.medaka.fasta.gz) | 12.9 MB |
+| Scaffolds | [`hifiasm.cov100.primary.medaka.scaffolds.fasta.gz`](https://github.com/anandamide420/Psilocybe-ochraceocentrata-genome/releases/download/v1.0/hifiasm.cov100.primary.medaka.scaffolds.fasta.gz) | 12.8 MB |
+| Scaffold layout (AGP) | [`hifiasm.cov100.primary.medaka.scaffolds.agp`](https://github.com/anandamide420/Psilocybe-ochraceocentrata-genome/releases/download/v1.0/hifiasm.cov100.primary.medaka.scaffolds.agp) | 18.5 KB |
+| Corrected contigs | [`hifiasm.cov100.primary.medaka.corrected.fasta.gz`](https://github.com/anandamide420/Psilocybe-ochraceocentrata-genome/releases/download/v1.0/hifiasm.cov100.primary.medaka.corrected.fasta.gz) | 12.8 MB |
+| Summary of all assemblies | [`P_ochraceocentrata.assembly_summary.tsv`](https://github.com/anandamide420/Psilocybe-ochraceocentrata-genome/releases/download/v1.0/P_ochraceocentrata.assembly_summary.tsv) | 2.1 KB |
+| Kraken report | [`P_ochraceocentrata-MGC-PlusPFP-16-2025-repeat-masking_bracken_species-100-with-unclassified-reads.kreport2`](https://github.com/anandamide420/Psilocybe-ochraceocentrata-genome/releases/download/v1.0/P_ochraceocentrata-MGC-PlusPFP-16-2025-repeat-masking_bracken_species-100-with-unclassified-reads.kreport2) | 307.5 KB |
+| Checksums | [`SHA256SUMS.txt`](https://github.com/anandamide420/Psilocybe-ochraceocentrata-genome/releases/download/v1.0/SHA256SUMS.txt) | 743 B |
+
+The three small text files (`.agp`, `.tsv`, `.kreport2`) and `SHA256SUMS.txt` are also committed in [`data/`](data/).
