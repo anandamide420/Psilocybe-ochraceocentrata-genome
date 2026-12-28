@@ -96,8 +96,98 @@ h2.sec{font-size:19px;margin:30px 0 8px;font-weight:650}
 footer a{color:var(--brand-ink)}
 .scrollto{scroll-margin-top:60px}
 </style>
+
+<style id="its-comparison-style">
+#its-comparison{margin-top:38px;padding-top:28px;border-top:1px solid var(--line);scroll-margin-top:110px;
+--its1:#174ea6;--its1bg:#eaf1fd;--its58:#11643f;--its58bg:#e5f4eb;--its2:#682fa8;--its2bg:#f1eafa;
+--itssnp:#fff;--itssnpbg:#b42332;--itsindel:#472c00;--itsindelbg:#ffd875;--itslink:#0f5c3e;}
+@media(prefers-color-scheme:dark){#its-comparison{--its1:#a9c7ff;--its1bg:#19283f;--its58:#8fe0b5;--its58bg:#163326;--its2:#d2b8ff;--its2bg:#2d2340;
+--itssnp:#fff;--itssnpbg:#b52e40;--itsindel:#ffe39a;--itsindelbg:#604500;--itslink:#8fe0bd;}}
+:root[data-theme=dark] #its-comparison{--its1:#a9c7ff;--its1bg:#19283f;--its58:#8fe0b5;--its58bg:#163326;--its2:#d2b8ff;--its2bg:#2d2340;
+--itssnp:#fff;--itssnpbg:#b52e40;--itsindel:#ffe39a;--itsindelbg:#604500;--itslink:#8fe0bd;}
+:root[data-theme=light] #its-comparison{--its1:#174ea6;--its1bg:#eaf1fd;--its58:#11643f;--its58bg:#163326;}
+:root[data-theme=light] #its-comparison{--its1:#174ea6;--its1bg:#eaf1fd;--its58:#11643f;--its58bg:#e5f4eb;--its2:#682fa8;--its2bg:#f1eafa;
+--itssnp:#fff;--itssnpbg:#b42332;--itsindel:#472c00;--itsindelbg:#ffd875;--itslink:#0f5c3e;}
+#its-comparison h2{margin-top:4px}
+#its-comparison .lede{max-width:none}
+#its-comparison .its-track{margin-top:3px}
+#its-comparison h3{font-size:16px;margin:26px 0 9px;font-weight:650}
+#its-comparison a{color:var(--itslink);text-underline-offset:2px}
+#its-comparison code,#its-comparison .its-mono{font-family:var(--mono);font-size:12px}
+#its-comparison .its-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:16px 0 8px}
+#its-comparison .its-kpis .stat{padding:13px 15px;min-width:0}
+#its-comparison .its-kpis .its-klabel{font-size:12px;color:var(--muted);margin-bottom:4px}
+#its-comparison .its-kpis .n{font-size:27px;line-height:1.2}
+#its-comparison .its-kpis .k{font-size:12px;margin-top:5px;line-height:1.45}
+#its-comparison .its-voucher{display:flex;justify-content:space-between;gap:8px;font-size:13px;line-height:1.8;flex-wrap:wrap}
+#its-comparison .its-voucher b{font-family:var(--mono)}
+#its-comparison .its-table{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--surface);margin:8px 0}
+#its-comparison table{width:100%;border-collapse:collapse;font-size:13px;text-align:left}
+#its-comparison th,#its-comparison td{padding:9px 11px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+#its-comparison thead th{background:var(--panel);color:var(--muted);font-size:11.5px;font-weight:600;line-height:1.35}
+#its-comparison tbody tr:last-child>*{border-bottom:0}
+#its-comparison .num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+#its-comparison small{display:block;color:var(--muted);font-size:11px;font-weight:400}
+#its-comparison .its-vs{display:inline-block;color:var(--muted);margin:0 6px;font-size:11px}
+#its-comparison .its-chip{display:inline-block;padding:1px 7px;border-radius:5px;font-size:12px;font-weight:650;white-space:nowrap}
+#its-comparison .r1{color:var(--its1);background:var(--its1bg)}
+#its-comparison .r58{color:var(--its58);background:var(--its58bg)}
+#its-comparison .r2{color:var(--its2);background:var(--its2bg)}
+#its-comparison .its-map{display:flex;width:100%;height:30px;border-radius:8px;overflow:hidden;margin:14px 0 5px;font:600 12px var(--mono)}
+#its-comparison .its-map span{display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden}
+#its-comparison .its-controls{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:10px 0}
+#its-comparison .its-alignment{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px;overflow:hidden}
+#its-comparison .its-block{padding:10px 0 12px;border-bottom:1px solid var(--line);scroll-margin-top:150px}
+#its-comparison .its-block:first-child{padding-top:0}
+#its-comparison .its-block:last-child{border-bottom:0;padding-bottom:0}
+#its-comparison .its-blockhead{font:11px var(--mono);color:var(--muted);margin-bottom:5px}
+#its-comparison .its-line{display:grid;grid-template-columns:132px 30px max-content 30px;align-items:center;gap:6px;font:13px/20px var(--mono);letter-spacing:0}
+#its-comparison .its-label{font:italic 12px var(--sans);color:var(--ink);white-space:nowrap}
+#its-comparison .its-pos{color:var(--muted);font-size:11px;text-align:right}
+#its-comparison .its-bases{display:flex;white-space:nowrap;min-width:0}
+#its-comparison .its-b{display:inline-block;flex:0 0 1.25ch;width:1.25ch;text-align:center;box-sizing:border-box;font-style:normal}
+#its-comparison .its-b.grp10{margin-left:5px}
+#its-comparison .its-ruler .its-bases{min-height:18px}#its-comparison .its-ruler .its-b{height:18px;color:var(--muted);font-size:10px;line-height:17px;overflow:visible;position:relative}
+#its-comparison .its-ruler .its-b span{position:absolute;left:0;top:0}
+#its-comparison .its-b.snp,#its-comparison .its-v.snp{background:var(--itssnpbg);color:var(--itssnp);font-weight:800;text-decoration:underline;text-underline-offset:2px}
+#its-comparison .its-b.indel,#its-comparison .its-v.indel{background:var(--itsindelbg);color:var(--itsindel);font-weight:800}
+#its-comparison .its-v{display:inline-block;min-width:20px;text-align:center;border-radius:3px;padding:0 3px}
+#its-comparison .its-match .its-b{color:var(--muted);background:transparent}
+#its-comparison .its-match .its-b.snp{color:var(--itssnp);background:var(--itssnpbg);text-decoration:none}
+#its-comparison .its-match .its-b.indel{color:var(--itsindel);background:var(--itsindelbg)}
+#its-comparison .its-track .its-b{height:7px;line-height:7px;border-top:3px solid currentColor;opacity:.8}
+#its-comparison .its-focus{outline:2px solid var(--ink);outline-offset:-1px;z-index:1}
+#its-comparison .its-legend-sw{display:inline-flex;align-items:center;justify-content:center;width:20px;height:18px;border-radius:3px;font:700 12px var(--mono)}
+#its-comparison .its-jump{font:12px var(--mono);color:var(--itslink);background:transparent;border:1px solid var(--line);border-radius:5px;padding:1px 7px;cursor:pointer}
+#its-comparison .its-jump:hover{border-color:var(--brand)}
+#its-comparison details{margin:12px 0}
+#its-comparison summary{cursor:pointer;font-weight:600;font-size:14px;padding:5px 0}
+#its-comparison [hidden]{display:none!important}
+@media(max-width:850px){
+ #its-comparison .its-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #its-comparison{scroll-margin-top:170px}
+}
+@media(max-width:600px){
+ #its-comparison .its-kpis{grid-template-columns:1fr 1fr;gap:7px}
+ #its-comparison .its-kpis .stat{padding:10px}
+ #its-comparison .its-kpis .n{font-size:23px}
+ #its-comparison .its-voucher-card{grid-column:1/-1}
+ #its-comparison .its-alignment{padding:10px 7px}
+ #its-comparison .its-line{grid-template-columns:1fr 30px 30px;gap:0 6px;font-size:12px}
+ #its-comparison .its-label{grid-column:1;grid-row:1;font-size:11px;line-height:16px}
+ #its-comparison .its-start{grid-column:2;grid-row:1;line-height:16px}
+ #its-comparison .its-end{grid-column:3;grid-row:1;line-height:16px}
+ #its-comparison .its-bases{grid-column:1/-1;grid-row:2}
+ #its-comparison .its-aux .its-label,#its-comparison .its-aux .its-pos{display:none}
+ #its-comparison .its-aux .its-bases{grid-row:1}
+ #its-comparison .its-map{font-size:11px}
+}
+ .bar.its-unpinned{position:relative;top:auto}
+@media print{#its-comparison .its-block{break-inside:avoid}#its-comparison .its-controls{display:none}}
+</style>
+
 </head><body>
-<header class="sitebar"><div class="in"><a class="brand" href="./"><img src="https://anandamide420.github.io/Psilocybe-natalensis/assets/mg_logo.png" alt="Medicinal Genomics logo"><span><i>P. ochraceocentrata</i> genome</span></a><nav aria-label="Site"><a href="./">← <i>P. ochraceocentrata</i> assembly report</a><a href="synteny-p-nat-vs-p-ochra.html" aria-current="page">Synteny vs <i>P. natalensis</i></a><a href="https://anandamide420.github.io/Psilocybe-natalensis/"><i>P. natalensis</i> genome project →</a></nav></div></header>
+<header class="sitebar"><div class="in"><a class="brand" href="./"><img src="https://anandamide420.github.io/Psilocybe-natalensis/assets/mg_logo.png" alt="Medicinal Genomics logo"><span><i>P. ochraceocentrata</i> genome</span></a><nav aria-label="Site"><a href="./">← <i>P. ochraceocentrata</i> assembly report</a><a href="synteny-p-nat-vs-p-ochra.html" aria-current="page">Synteny vs <i>P. natalensis</i></a><a href="#its-comparison">ITS comparison</a><a href="https://anandamide420.github.io/Psilocybe-natalensis/"><i>P. natalensis</i> genome project →</a></nav></div></header>
 <div class="wrap">
   <div style="display:flex;align-items:flex-start;gap:16px;flex-wrap:wrap">
     <div>
@@ -156,6 +246,176 @@ footer a{color:var(--brand-ink)}
     <tr><td>Other inversions ≥ 100 kb</td><td class="c">contig_784_1 · contig_380_1 · contig_2369_1</td><td>chr4 0.20–0.31 Mb (108 kb) · chr5 2.15–2.25 Mb (105 kb) · chr5 2.40–2.53 Mb (128 kb)</td><td>Inverted blocks inside single <i>P. natalensis</i> contigs.</td></tr>
   </table></div>
   <p class="note2">The chr13 side of the breakpoint (2.40–2.57 Mb) lies inside the single unbroken 3.86 Mb <i>P. ochraceocentrata</i> contig ptg000016l, so the join is in the <i>P. natalensis</i> contigs rather than a scaffolding join in <i>P. ochraceocentrata</i>. It is a local join, not a megabase-scale arm exchange; chr1–chr13 otherwise line up one-to-one.</p>
+
+<section id="its-comparison" aria-labelledby="its-comparison-title">
+  <div class="eyebrow">Ribosomal barcode · ITS1–5.8S–ITS2</div>
+  <h2 class="sec" id="its-comparison-title">ITS comparison: <i>P. ochraceocentrata</i> vs <i>P. natalensis</i></h2>
+  <p class="lede">The 623 bp and 622 bp ITS barcodes extracted from the two assemblies differ at <b>11 substitutions and 5 single-base indels</b>. Most differences are in ITS1, while the complete 157 bp 5.8S rRNA is identical.</p>
+  <p class="note2"><b><i>P. ochraceocentrata</i></b>: <code>hifiasm.cov100.primary.medaka.scaffolds.fasta</code>, chr6 <code>CM039003.1_RagTag</code>:1,417,170–1,417,792 (+). This is the predominant ITS copy, present identically 78 times in the scaffolded assembly; a few other rDNA copies differ slightly.
+  <br><b><i>P. natalensis</i></b>: <code>natalensis.hap.fa.gz</code>, <code>hap_contig_2456_1</code>:3,680–4,301 (−), shown reverse-complemented in the 5′→3′ direction. Genomic coordinates are 1-based and inclusive.</p>
+
+  <div class="its-kpis">
+    <div class="stat"><div class="its-klabel">Pairwise ITS identity</div><div class="n">97.44%</div><div class="k">609/625 alignment columns<br>11 SNPs + 5 indel bp</div></div>
+    <div class="stat"><div class="its-klabel">ITS1 identity</div><div class="n">95.87%</div><div class="k">232/242 alignment columns<br>ΔGC +2.74 pp</div></div>
+    <div class="stat"><div class="its-klabel">ITS2 identity</div><div class="n">97.35%</div><div class="k">220/226 alignment columns<br>ΔGC +1.29 pp</div></div>
+    <div class="stat its-voucher-card"><div class="its-klabel">NCBI voucher confirmation</div>
+      <div class="its-voucher"><a href="https://www.ncbi.nlm.nih.gov/nuccore/PQ315826.1" target="_blank" rel="noopener">PQ315826.1</a><b>100.00%</b></div>
+      <div class="its-voucher"><a href="https://www.ncbi.nlm.nih.gov/nuccore/PQ315829.1" target="_blank" rel="noopener">PQ315829.1</a><b>99.68%</b></div>
+      <div class="k"><i>P. ochraceocentrata</i> / <i>P. natalensis</i>, respectively</div>
+    </div>
+  </div>
+  <p class="note2">ΔGC = GC content of <i>P. natalensis</i> minus GC content of <i>P. ochraceocentrata</i>, in percentage points (pp). Positive values mean higher GC in <i>P. natalensis</i>.</p>
+
+  <h3>Comparison by region</h3>
+  <div class="its-map" role="img" aria-label="Alignment regions: ITS1 columns 1–242; 5.8S columns 243–399; ITS2 columns 400–625">
+    <span class="r1" style="flex:242">ITS1</span><span class="r58" style="flex:157">5.8S · 100%</span><span class="r2" style="flex:226">ITS2</span>
+  </div>
+  <div class="its-table" tabindex="0" role="region" aria-label="ITS comparison by region"><table>
+   <thead><tr><th scope="col">Region</th><th scope="col" class="num"><i>P. ochraceocentrata</i><br>length / positions</th><th scope="col" class="num"><i>P. natalensis</i><br>length / positions</th><th scope="col" class="num">Identity</th><th scope="col" class="num">SNPs</th><th scope="col" class="num">Indel bp</th><th scope="col" class="num">GC <i>P. ochraceocentrata</i></th><th scope="col" class="num">GC <i>P. natalensis</i></th><th scope="col" class="num">ΔGC</th></tr></thead>
+   <tbody><tr><th scope="row"><b>Full ITS</b></th>
+<td class="num">623 bp<small>1–623</small></td>
+<td class="num">622 bp<small>1–622</small></td>
+<td class="num"><b>97.44%</b><small>609/625</small></td>
+<td class="num">11</td><td class="num">5</td>
+<td class="num">43.02%</td><td class="num">44.53%</td><td class="num">+1.52 pp</td></tr><tr><th scope="row"><span class="its-chip r1">ITS1</span></th>
+<td class="num">240 bp<small>1–240</small></td>
+<td class="num">241 bp<small>1–241</small></td>
+<td class="num"><b>95.87%</b><small>232/242</small></td>
+<td class="num">7</td><td class="num">3</td>
+<td class="num">40.00%</td><td class="num">42.74%</td><td class="num">+2.74 pp</td></tr><tr><th scope="row"><span class="its-chip r58">5.8S</span></th>
+<td class="num">157 bp<small>241–397</small></td>
+<td class="num">157 bp<small>242–398</small></td>
+<td class="num"><b>100.00%</b><small>157/157</small></td>
+<td class="num">0</td><td class="num">0</td>
+<td class="num">45.22%</td><td class="num">45.22%</td><td class="num">0.00 pp</td></tr><tr><th scope="row"><span class="its-chip r2">ITS2</span></th>
+<td class="num">226 bp<small>398–623</small></td>
+<td class="num">224 bp<small>399–622</small></td>
+<td class="num"><b>97.35%</b><small>220/226</small></td>
+<td class="num">4</td><td class="num">2</td>
+<td class="num">44.69%</td><td class="num">45.98%</td><td class="num">+1.29 pp</td></tr></tbody>
+  </table></div>
+  <p class="note2">Identity is the number of identical bases divided by all alignment columns, counting each gap column as a difference. GC is calculated from ungapped bases. The extracted interval follows the voucher records, which describe ITS1 and ITS2 as partial sequences. Those two vouchers do not specify internal boundaries; the 5.8S boundaries were transferred from the annotated <i>Psilocybe semilanceata</i> record <a href="https://www.ncbi.nlm.nih.gov/nuccore/AJ519801.1" target="_blank" rel="noopener">AJ519801.1</a>, whose 157 bp 5.8S sequence occurs identically in both assemblies and both vouchers. The remaining sequence before and after 5.8S is reported as ITS1 and ITS2, respectively. Region positions are 1-based within each extracted barcode.</p>
+
+  <h3>Voucher verification and cross-species comparisons</h3>
+  <div class="its-table" tabindex="0" role="region" aria-label="ITS voucher verification"><table>
+   <thead><tr><th scope="col">Sequences compared</th><th scope="col">Comparison</th><th scope="col" class="num">Identity</th><th scope="col" class="num">Matches / columns</th><th scope="col" class="num">SNPs</th><th scope="col" class="num">Indel bp</th><th scope="col">Details</th></tr></thead>
+   <tbody><tr><td><i>P. ochraceocentrata</i> assembly<span class="its-vs">vs</span><i>P. ochraceocentrata</i> voucher <a href="https://www.ncbi.nlm.nih.gov/nuccore/PQ315826.1" target="_blank" rel="noopener">PQ315826.1</a></td><td>Same species</td><td class="num"><b>100.00%</b></td><td class="num">623/623</td><td class="num">0</td><td class="num">0</td><td>Identical</td></tr><tr><td><i>P. natalensis</i> assembly<span class="its-vs">vs</span><i>P. natalensis</i> voucher <a href="https://www.ncbi.nlm.nih.gov/nuccore/PQ315829.1" target="_blank" rel="noopener">PQ315829.1</a></td><td>Same species</td><td class="num"><b>99.68%</b></td><td class="num">620/622</td><td class="num">2</td><td class="num">0</td><td>Assembly → voucher: <span class="its-mono">59 C→T (ITS1); 596 G→A (ITS2)</span></td></tr><tr><td><i>P. ochraceocentrata</i> assembly<span class="its-vs">vs</span><i>P. natalensis</i> assembly</td><td>Cross-species</td><td class="num"><b>97.44%</b></td><td class="num">609/625</td><td class="num">11</td><td class="num">5</td><td>See alignment below</td></tr><tr><td><i>P. ochraceocentrata</i> assembly<span class="its-vs">vs</span><i>P. natalensis</i> voucher <a href="https://www.ncbi.nlm.nih.gov/nuccore/PQ315829.1" target="_blank" rel="noopener">PQ315829.1</a></td><td>Cross-species</td><td class="num"><b>97.28%</b></td><td class="num">608/625</td><td class="num">12</td><td class="num">5</td><td>Global end-to-end alignment</td></tr><tr><td><i>P. natalensis</i> assembly<span class="its-vs">vs</span><i>P. ochraceocentrata</i> voucher <a href="https://www.ncbi.nlm.nih.gov/nuccore/PQ315826.1" target="_blank" rel="noopener">PQ315826.1</a></td><td>Cross-species</td><td class="num"><b>97.44%</b></td><td class="num">609/625</td><td class="num">11</td><td class="num">5</td><td>Global end-to-end alignment</td></tr><tr><td><i>P. ochraceocentrata</i> voucher <a href="https://www.ncbi.nlm.nih.gov/nuccore/PQ315826.1" target="_blank" rel="noopener">PQ315826.1</a><span class="its-vs">vs</span><i>P. natalensis</i> voucher <a href="https://www.ncbi.nlm.nih.gov/nuccore/PQ315829.1" target="_blank" rel="noopener">PQ315829.1</a></td><td>Cross-species</td><td class="num"><b>97.28%</b></td><td class="num">608/625</td><td class="num">12</td><td class="num">5</td><td>Global end-to-end alignment</td></tr></tbody>
+  </table></div>
+  <p class="note2"><a href="https://www.ncbi.nlm.nih.gov/nuccore/PQ315826.1" target="_blank" rel="noopener">PQ315826.1</a>: <i>P. ochraceocentrata</i> voucher C. Sharp:CS-3309. <a href="https://www.ncbi.nlm.nih.gov/nuccore/PQ315829.1" target="_blank" rel="noopener">PQ315829.1</a>: <i>P. natalensis</i> holotype voucher LZ:6266. All comparisons use global pairwise alignment (Biopython PairwiseAligner; match +2, mismatch −3, gap opening −5, gap extension −2).</p>
+
+  <h3>Base-by-base alignment</h3>
+  <div class="legend">
+   <span class="it"><span class="its-chip r1">ITS1</span></span><span class="it"><span class="its-chip r58">5.8S</span></span><span class="it"><span class="its-chip r2">ITS2</span></span>
+   <span class="it"><span class="its-legend-sw its-v snp">×</span>SNP</span>
+   <span class="it"><span class="its-legend-sw its-v indel">−</span>Indel (gap)</span>
+   <span class="it"><span class="its-mono">|</span>Identical base</span>
+  </div>
+  <div class="its-controls">
+   <label class="toggle"><input type="checkbox" id="its-only-variants"> Show only blocks with differences</label>
+   <div class="jumps" style="margin:0"><button type="button" id="its-variant-toggle" aria-expanded="true" aria-controls="its-variant-panel">Hide variant list</button></div>
+  </div>
+  <div id="its-variant-panel">
+   <div class="its-table" tabindex="0" role="region" aria-label="All ITS variant positions"><table>
+    <thead><tr><th scope="col" class="num">Alignment column</th><th scope="col">Region</th><th scope="col">Difference</th><th scope="col" class="num"><i>P. ochraceocentrata</i> position</th><th scope="col" class="num"><i>P. natalensis</i> position</th><th scope="col">Bases<br><i>P. ochraceocentrata</i> / <i>P. natalensis</i></th></tr></thead>
+    <tbody><tr><td class="num"><button type="button" class="its-jump" data-col="73" aria-label="Show alignment column 73">73</button></td>
+<td><span class="its-chip r1">ITS1</span></td><td>SNP</td>
+<td class="num its-mono">73</td><td class="num its-mono">73</td>
+<td class="its-mono"><span class="its-v snp">T</span> / <span class="its-v snp">C</span></td></tr><tr><td class="num"><button type="button" class="its-jump" data-col="101" aria-label="Show alignment column 101">101</button></td>
+<td><span class="its-chip r1">ITS1</span></td><td>SNP</td>
+<td class="num its-mono">101</td><td class="num its-mono">101</td>
+<td class="its-mono"><span class="its-v snp">T</span> / <span class="its-v snp">C</span></td></tr><tr><td class="num"><button type="button" class="its-jump" data-col="103" aria-label="Show alignment column 103">103</button></td>
+<td><span class="its-chip r1">ITS1</span></td><td>Deletion in <i>P. natalensis</i></td>
+<td class="num its-mono">103</td><td class="num its-mono">gap after 102</td>
+<td class="its-mono"><span class="its-v indel">T</span> / <span class="its-v indel">-</span></td></tr><tr><td class="num"><button type="button" class="its-jump" data-col="113" aria-label="Show alignment column 113">113</button></td>
+<td><span class="its-chip r1">ITS1</span></td><td>SNP</td>
+<td class="num its-mono">113</td><td class="num its-mono">112</td>
+<td class="its-mono"><span class="its-v snp">T</span> / <span class="its-v snp">C</span></td></tr><tr><td class="num"><button type="button" class="its-jump" data-col="126" aria-label="Show alignment column 126">126</button></td>
+<td><span class="its-chip r1">ITS1</span></td><td>SNP</td>
+<td class="num its-mono">126</td><td class="num its-mono">125</td>
+<td class="its-mono"><span class="its-v snp">A</span> / <span class="its-v snp">G</span></td></tr><tr><td class="num"><button type="button" class="its-jump" data-col="131" aria-label="Show alignment column 131">131</button></td>
+<td><span class="its-chip r1">ITS1</span></td><td>Insertion in <i>P. natalensis</i></td>
+<td class="num its-mono">gap after 130</td><td class="num its-mono">130</td>
+<td class="its-mono"><span class="its-v indel">-</span> / <span class="its-v indel">G</span></td></tr><tr><td class="num"><button type="button" class="its-jump" data-col="134" aria-label="Show alignment column 134">134</button></td>
+<td><span class="its-chip r1">ITS1</span></td><td>Insertion in <i>P. natalensis</i></td>
+<td class="num its-mono">gap after 132</td><td class="num its-mono">133</td>
+<td class="its-mono"><span class="its-v indel">-</span> / <span class="its-v indel">C</span></td></tr><tr><td class="num"><button type="button" class="its-jump" data-col="136" aria-label="Show alignment column 136">136</button></td>
+<td><span class="its-chip r1">ITS1</span></td><td>SNP</td>
+<td class="num its-mono">134</td><td class="num its-mono">135</td>
+<td class="its-mono"><span class="its-v snp">A</span> / <span class="its-v snp">C</span></td></tr><tr><td class="num"><button type="button" class="its-jump" data-col="167" aria-label="Show alignment column 167">167</button></td>
+<td><span class="its-chip r1">ITS1</span></td><td>SNP</td>
+<td class="num its-mono">165</td><td class="num its-mono">166</td>
+<td class="its-mono"><span class="its-v snp">T</span> / <span class="its-v snp">C</span></td></tr><tr><td class="num"><button type="button" class="its-jump" data-col="174" aria-label="Show alignment column 174">174</button></td>
+<td><span class="its-chip r1">ITS1</span></td><td>SNP</td>
+<td class="num its-mono">172</td><td class="num its-mono">173</td>
+<td class="its-mono"><span class="its-v snp">C</span> / <span class="its-v snp">T</span></td></tr><tr><td class="num"><button type="button" class="its-jump" data-col="454" aria-label="Show alignment column 454">454</button></td>
+<td><span class="its-chip r2">ITS2</span></td><td>Deletion in <i>P. natalensis</i></td>
+<td class="num its-mono">452</td><td class="num its-mono">gap after 452</td>
+<td class="its-mono"><span class="its-v indel">T</span> / <span class="its-v indel">-</span></td></tr><tr><td class="num"><button type="button" class="its-jump" data-col="457" aria-label="Show alignment column 457">457</button></td>
+<td><span class="its-chip r2">ITS2</span></td><td>SNP</td>
+<td class="num its-mono">455</td><td class="num its-mono">455</td>
+<td class="its-mono"><span class="its-v snp">A</span> / <span class="its-v snp">C</span></td></tr><tr><td class="num"><button type="button" class="its-jump" data-col="564" aria-label="Show alignment column 564">564</button></td>
+<td><span class="its-chip r2">ITS2</span></td><td>Deletion in <i>P. natalensis</i></td>
+<td class="num its-mono">562</td><td class="num its-mono">gap after 561</td>
+<td class="its-mono"><span class="its-v indel">T</span> / <span class="its-v indel">-</span></td></tr><tr><td class="num"><button type="button" class="its-jump" data-col="585" aria-label="Show alignment column 585">585</button></td>
+<td><span class="its-chip r2">ITS2</span></td><td>SNP</td>
+<td class="num its-mono">583</td><td class="num its-mono">582</td>
+<td class="its-mono"><span class="its-v snp">A</span> / <span class="its-v snp">T</span></td></tr><tr><td class="num"><button type="button" class="its-jump" data-col="597" aria-label="Show alignment column 597">597</button></td>
+<td><span class="its-chip r2">ITS2</span></td><td>SNP</td>
+<td class="num its-mono">595</td><td class="num its-mono">594</td>
+<td class="its-mono"><span class="its-v snp">T</span> / <span class="its-v snp">C</span></td></tr><tr><td class="num"><button type="button" class="its-jump" data-col="599" aria-label="Show alignment column 599">599</button></td>
+<td><span class="its-chip r2">ITS2</span></td><td>SNP</td>
+<td class="num its-mono">597</td><td class="num its-mono">596</td>
+<td class="its-mono"><span class="its-v snp">C</span> / <span class="its-v snp">G</span></td></tr></tbody>
+   </table></div>
+   <p class="note2">Select an alignment column to locate it below. Indels are described relative to <i>P. ochraceocentrata</i>. In repetitive sequence, an indel can have more than one equivalent placement; all optimal alignments under these scoring settings have the same counts of SNPs and indel bases.</p>
+  </div>
+  <p class="note2" id="its-view-status" aria-live="polite">Showing all 625 alignment columns.</p>
+  <div class="its-alignment" id="its-alignment" aria-label="Pairwise ITS alignment"><pre style="white-space:pre-wrap;overflow-wrap:anywhere;font:12px/1.5 var(--mono)">Columns 1
+CATTATTGAATAACTTTGGCGTGGTTGTAGCTGGCCCTCTCGGGGGCATGTGCTCGCCCG
+CATTATTGAATAACTTTGGCGTGGTTGTAGCTGGCCCTCTCGGGGGCATGTGCTCGCCCG
+
+Columns 61
+TCATCTTTATATTTCCACCTGTGCACTTTTTGTAGATCATTGTTTTTGGAAGTTGGATTG
+TCATCTTTATATCTCCACCTGTGCACTTTTTGTAGATCATCG-TTTTGGAAGCTGGATTG
+
+Columns 121
+AAGTCAGAGA-GT-AATCTCTGATGAATTGAAGGCTTTCTCAATGGTGGTCTACGTTTTC
+AAGTCGGAGAGGTCACTCTCTGATGAATTGAAGGCTTTCTCAATGGCGGTCTATGTTTTC
+
+Columns 181
+ATATACTCCAATGAATGTAACAGAATGTATCTATATGGCCTTGTGCCTATAAAACAATAT
+ATATACTCCAATGAATGTAACAGAATGTATCTATATGGCCTTGTGCCTATAAAACAATAT
+
+Columns 241
+ACAACTTTCAGCAACGGATCTCTTGGCTCTCGCATCGATGAAGAACGCAGCGAAATGCGA
+ACAACTTTCAGCAACGGATCTCTTGGCTCTCGCATCGATGAAGAACGCAGCGAAATGCGA
+
+Columns 301
+TAAGTAATGTGAATTGCAGAATTCAGTGAATCATCGAATCTTTGAACGCACCTTGCGCTC
+TAAGTAATGTGAATTGCAGAATTCAGTGAATCATCGAATCTTTGAACGCACCTTGCGCTC
+
+Columns 361
+CTTGGTATTCCGAGGAGCATGCCTGTTTGAGTGTCATTAAATTCTCAACCTTACCAGCTT
+CTTGGTATTCCGAGGAGCATGCCTGTTTGAGTGTCATTAAATTCTCAACCTTACCAGCTT
+
+Columns 421
+TTGTTAGCTTGTGTAATGGCTTGGACTTGGGGGTTTATTTTGCCGGCTTCTTACGAAGTC
+TTGTTAGCTTGTGTAATGGCTTGGACTTGGGGG-TTCTTTTGCCGGCTTCTTACGAAGTC
+
+Columns 481
+AGCTCCCCTTAAATGCATTAGCCGGCTGCCCGCTGTGGACCGTCTATTGGTGTGATAATT
+AGCTCCCCTTAAATGCATTAGCCGGCTGCCCGCTGTGGACCGTCTATTGGTGTGATAATT
+
+Columns 541
+ATCTACGCCGTGGATGTCTGCTATTAATGGGTTGAAGCTGCTTCAAACCGTCTGTTTACT
+ATCTACGCCGTGGATGTCTGCTA-TAATGGGTTGAAGCTGCTTCTAACCGTCTGTTCAGT
+
+Columns 601
+CAGACAATTAATGACAATTTGACCT
+CAGACAATTAATGACAATTTGACCT</pre>
+</div>
+  <p class="note2">The ruler above each block numbers alignment columns. Numbers beside each sequence are positions within that species' ungapped barcode.</p>
+ </section>
 
   <footer>Alignment: <code>minimap2 2.28 -x asm20 -c --eqx</code>, <i>P. natalensis</i> purged contigs vs <i>P. ochraceocentrata</i> scaffolds; primary alignments with MAPQ ≥ 10. Synteny blocks chain alignments of the same contig, chromosome and strand separated by &lt; 30 kb (alignments ≥ 500 bp, identity ≥ 65%). ANI from <code>skani dist</code>.
   · <a href="./">Back to the <i>P. ochraceocentrata</i> assembly report</a> · <a href="https://github.com/anandamide420/Psilocybe-ochraceocentrata-genome/releases/tag/v1.0">Assembly files (release v1.0)</a> · <a href="https://anandamide420.github.io/Psilocybe-natalensis/reports/synteny-karyotype.html"><i>P. natalensis</i> → <i>P. cubensis</i> karyotype</a></footer>
@@ -345,4 +605,115 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape")modal.classList.remo
 render();
 
 </script>
+
+<script id="its-comparison-script">
+(()=>{
+ const data={"a":"CATTATTGAATAACTTTGGCGTGGTTGTAGCTGGCCCTCTCGGGGGCATGTGCTCGCCCGTCATCTTTATATTTCCACCTGTGCACTTTTTGTAGATCATTGTTTTTGGAAGTTGGATTGAAGTCAGAGA-GT-AATCTCTGATGAATTGAAGGCTTTCTCAATGGTGGTCTACGTTTTCATATACTCCAATGAATGTAACAGAATGTATCTATATGGCCTTGTGCCTATAAAACAATATACAACTTTCAGCAACGGATCTCTTGGCTCTCGCATCGATGAAGAACGCAGCGAAATGCGATAAGTAATGTGAATTGCAGAATTCAGTGAATCATCGAATCTTTGAACGCACCTTGCGCTCCTTGGTATTCCGAGGAGCATGCCTGTTTGAGTGTCATTAAATTCTCAACCTTACCAGCTTTTGTTAGCTTGTGTAATGGCTTGGACTTGGGGGTTTATTTTGCCGGCTTCTTACGAAGTCAGCTCCCCTTAAATGCATTAGCCGGCTGCCCGCTGTGGACCGTCTATTGGTGTGATAATTATCTACGCCGTGGATGTCTGCTATTAATGGGTTGAAGCTGCTTCAAACCGTCTGTTTACTCAGACAATTAATGACAATTTGACCT","b":"CATTATTGAATAACTTTGGCGTGGTTGTAGCTGGCCCTCTCGGGGGCATGTGCTCGCCCGTCATCTTTATATCTCCACCTGTGCACTTTTTGTAGATCATCG-TTTTGGAAGCTGGATTGAAGTCGGAGAGGTCACTCTCTGATGAATTGAAGGCTTTCTCAATGGCGGTCTATGTTTTCATATACTCCAATGAATGTAACAGAATGTATCTATATGGCCTTGTGCCTATAAAACAATATACAACTTTCAGCAACGGATCTCTTGGCTCTCGCATCGATGAAGAACGCAGCGAAATGCGATAAGTAATGTGAATTGCAGAATTCAGTGAATCATCGAATCTTTGAACGCACCTTGCGCTCCTTGGTATTCCGAGGAGCATGCCTGTTTGAGTGTCATTAAATTCTCAACCTTACCAGCTTTTGTTAGCTTGTGTAATGGCTTGGACTTGGGGG-TTCTTTTGCCGGCTTCTTACGAAGTCAGCTCCCCTTAAATGCATTAGCCGGCTGCCCGCTGTGGACCGTCTATTGGTGTGATAATTATCTACGCCGTGGATGTCTGCTA-TAATGGGTTGAAGCTGCTTCTAACCGTCTGTTCAGTCAGACAATTAATGACAATTTGACCT","b1":242,"b2":399};
+ const root=document.getElementById('its-comparison');
+ const viewer=document.getElementById('its-alignment');
+ const only=document.getElementById('its-only-variants');
+ const status=document.getElementById('its-view-status');
+ const toggle=document.getElementById('its-variant-toggle');
+ const variantPanel=document.getElementById('its-variant-panel');
+ let width=0;
+ function chooseWidth(){
+   const w=viewer.clientWidth;
+   const cs=getComputedStyle(viewer);
+   const avail=w-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight);
+   const mobile=matchMedia('(max-width:600px)').matches;
+   const probe=document.createElement('span');
+   probe.style.cssText='position:absolute;visibility:hidden;white-space:pre;font-family:var(--mono);font-size:'+(mobile?12:13)+'px';
+   probe.textContent='0000000000';viewer.appendChild(probe);
+   const ch=probe.getBoundingClientRect().width/10;probe.remove();
+   const space=mobile?avail:avail-132-30-30-18;
+   let best=10;
+   for(const n of [10,20,30,40,50,60,70,80]){
+      if(n*1.25*ch+(n/10-1)*5<=space-2)best=n;
+   }
+   return best;
+ }
+ function render(force=false){
+   const n=chooseWidth();
+   if(!force&&n===width)return;
+   width=n;
+   let html='';
+   let ai=0,bi=0;
+   for(let s=0;s<data.a.length;s+=n){
+     const e=Math.min(s+n,data.a.length);
+     let track='',top='',mid='',bot='',ruler='';
+     let aStart=null,bStart=null,aEnd=null,bEnd=null,diff=0;
+     for(let i=s;i<e;i++){
+       const a=data.a[i],b=data.b[i];
+       if(a!=='-'){ai++;if(aStart===null)aStart=ai;aEnd=ai;}
+       if(b!=='-'){bi++;if(bStart===null)bStart=bi;bEnd=bi;}
+       const r=i<data.b1?['ITS1','r1']:i<data.b2?['5.8S','r58']:['ITS2','r2'];
+       const t=a===b?'match':(a==='-'||b==='-')?'indel':'snp';
+       if(t!=='match')diff++;
+       const g=(i-s)>0&&(i-s)%10===0?' grp10':'';
+       const title='Alignment column '+(i+1)+' · '+r[0]+' · P. ochraceocentrata '+(a==='-'?'gap':ai+':'+a)+' · P. natalensis '+(b==='-'?'gap':bi+':'+b)+(t==='match'?'':' · '+(t==='snp'?'SNP':'indel'));
+       const attrs=' data-col="'+(i+1)+'" title="'+title+'"';
+       track+='<span class="its-b '+r[1]+g+'" title="'+r[0]+'"></span>';
+       top+='<span class="its-b '+r[1]+' '+t+g+'"'+attrs+'>'+a+'</span>';
+       bot+='<span class="its-b '+r[1]+' '+t+g+'"'+attrs+'>'+b+'</span>';
+       mid+='<span class="its-b '+t+g+'">'+(t==='match'?'|':t==='snp'?'×':'·')+'</span>';
+       ruler+='<span class="its-b'+g+'">'+((i-s)%10===0?'<span>'+(i+1)+'</span>':'')+'</span>';
+     }
+     const line=(label,start,body,end,extra='')=>'<div class="its-line '+extra+'"><span class="its-label">'+label+'</span><span class="its-pos its-start">'+start+'</span><span class="its-bases">'+body+'</span><span class="its-pos its-end">'+end+'</span></div>';
+     html+='<div class="its-block" data-start="'+(s+1)+'" data-end="'+e+'" data-diff="'+diff+'"'+(only.checked&&!diff?' hidden':'')+'>'
+       +line('','',ruler,'','its-aux its-ruler')
+       +line('','',track,'','its-aux its-track')
+       +line('<i>P. ochraceocentrata</i>',aStart??'–',top,aEnd??'–')
+       +line('','',mid,'','its-aux its-match')
+       +line('<i>P. natalensis</i>',bStart??'–',bot,bEnd??'–')
+       +'</div>';
+   }
+   viewer.innerHTML=html;
+   const blocks=[...viewer.querySelectorAll('.its-block')];
+   status.textContent=only.checked?'Showing '+blocks.filter(b=>!b.hidden).length+' of '+blocks.length+' alignment blocks containing differences.':'Showing all '+data.a.length+' alignment columns.';
+ }
+ only.addEventListener('change',()=>render(true));
+ toggle.addEventListener('click',()=>{
+   const open=variantPanel.hidden;
+   variantPanel.hidden=!open;
+   toggle.setAttribute('aria-expanded',String(open));
+   toggle.textContent=open?'Hide variant list':'Show all 16 variant positions';
+ });
+ root.querySelectorAll('.its-jump').forEach(btn=>btn.addEventListener('click',()=>{
+   const col=Number(btn.dataset.col);
+   const block=[...viewer.querySelectorAll('.its-block')].find(b=>col>=Number(b.dataset.start)&&col<=Number(b.dataset.end));
+   if(!block)return;
+   block.hidden=false;
+   viewer.querySelectorAll('.its-focus').forEach(el=>el.classList.remove('its-focus'));
+   block.querySelectorAll('[data-col="'+col+'"]').forEach(el=>el.classList.add('its-focus'));
+   block.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'center'});
+ }));
+ render(true);
+ let timer;
+ window.addEventListener('resize',()=>{clearTimeout(timer);timer=setTimeout(()=>render(false),100);});
+ const controlBar=document.querySelector('.bar');
+ function updateControls(){
+   if(!controlBar)return;
+   const nav=document.querySelector('.sitebar');
+   const navH=nav?nav.getBoundingClientRect().height:0;
+   const threshold=navH+controlBar.getBoundingClientRect().height+20;
+   controlBar.classList.toggle('its-unpinned',root.getBoundingClientRect().top<threshold);
+ }
+ window.addEventListener('scroll',updateControls,{passive:true});
+ window.addEventListener('resize',updateControls);
+ updateControls();
+ function anchor(){
+   if(location.hash==='#its-comparison'){
+      const nav=document.querySelector('.sitebar');
+      if(nav)root.style.scrollMarginTop=(nav.getBoundingClientRect().height+12)+'px';
+      root.scrollIntoView({block:'start'});
+   }
+ }
+ window.addEventListener('load',anchor);
+ document.querySelectorAll('a[href="#its-comparison"]').forEach(a=>a.addEventListener('click',()=>{
+   const nav=document.querySelector('.sitebar');
+   if(nav)root.style.scrollMarginTop=(nav.getBoundingClientRect().height+12)+'px';
+ }));
+})();
+</script>
+
 </body></html>
